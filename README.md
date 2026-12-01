@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Diet Log Insight Tool
 
 A Java-based console application for managing food records, tracking meals, and monitoring daily and weekly nutritional intake.
@@ -110,3 +111,7 @@ B.E. Computer Science and Engineering (AI & ML)
 Chitkara University, Punjab
 
 **Project Code:** JAVA-P014
+=======
+# Diet-Log-Insight-Tool
+Java-based Diet and Nutrition Management System using JDBC and MySQL
+>>>>>>> refs/remotes/origin/main
